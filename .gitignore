@@ -1,0 +1,9 @@
+# Local research, QA tooling and workspace helpers — never part of the site.
+research/
+.qa/
+.tools/
+usage-monitor/
+
+# Local editor / OS noise.
+.DS_Store
+Thumbs.db

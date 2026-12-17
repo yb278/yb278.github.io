@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-labelledby="motif-title motif-desc">
+  <title id="motif-title">Open Section</title>
+  <desc id="motif-desc">Three concentric ink rings opened by a wedge at the upper right, with one vermilion point at the centre.</desc>
+  <g fill="none" stroke="#17130F" stroke-width="2.8">
+    <path d="M216.4 81A104 104 0 1 1 158.9 23.6"/>
+    <path d="M188.6 92.3A74 74 0 1 1 147.7 51.4"/>
+    <path d="M160.8 103.5A44 44 0 1 1 136.5 79.2"/>
+    <path d="M160.8 103.5L216.4 81M136.5 79.2L158.9 23.6"/>
+  </g>
+  <circle cx="120" cy="120" r="8.5" fill="#B63918"/>
+</svg>

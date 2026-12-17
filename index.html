@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en-GB" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+
+  <title>Yaseen Barlas — Software Developer &amp; CS Undergraduate</title>
+  <meta name="description" content="Yaseen Barlas is a computer science undergraduate at City St George’s, University of London, building useful software for the web, the command line and the occasional home server.">
+  <meta name="author" content="Yaseen Barlas">
+  <meta name="theme-color" content="#F4EFE5">
+
+  <!-- Canonical and social sharing. Update these if the site moves to a custom domain. -->
+  <link rel="canonical" href="https://yb278.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Yaseen Barlas">
+  <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="Yaseen Barlas — Software Developer &amp; CS Undergraduate">
+  <meta property="og:description" content="Yaseen Barlas is a computer science undergraduate at City St George’s, University of London, building useful software for the web, the command line and the occasional home server.">
+  <meta property="og:url" content="https://yb278.github.io/">
+  <meta property="og:image" content="https://yb278.github.io/assets/og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Yaseen Barlas — software developer and computer science undergraduate.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Yaseen Barlas — Software Developer &amp; CS Undergraduate">
+  <meta name="twitter:description" content="Yaseen Barlas is a computer science undergraduate at City St George’s, University of London, building useful software for the web, the command line and the occasional home server.">
+  <meta name="twitter:image" content="https://yb278.github.io/assets/og-image.png">
+  <meta name="twitter:image:alt" content="Yaseen Barlas — software developer and computer science undergraduate.">
+
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+
+  <!-- Self-hosted fonts: Fraunces and Instrument Sans are needed for first paint. -->
+  <link rel="preload" href="assets/fonts/fraunces-600.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-sans-var.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- Progressive enhancement flag. Without JS (or with reduced motion) nothing is hidden. -->
+  <script>
+    if ('IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.replace('no-js', 'js');
+    }
+  </script>
+</head>
+
+<body id="top">
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand brand--header" href="#top" aria-label="Yaseen Barlas, back to top">Yaseen Barlas<span class="brand-mark" aria-hidden="true"></span></a>
+
+      <nav class="primary-nav" aria-label="Primary">
+        <ul class="primary-list">
+          <li><a href="#work"><span class="u-draw">Work</span></a></li>
+          <li><a href="#about"><span class="u-draw">About</span></a></li>
+          <li><a href="#contact"><span class="u-draw">Contact</span></a></li>
+        </ul>
+      </nav>
+
+      <a class="header-github" href="https://github.com/yb278" target="_blank" rel="noopener noreferrer">
+        <span class="u-draw">GitHub</span>
+        <span class="arrow" aria-hidden="true">↗</span>
+        <span class="sr-only"> (opens in a new tab)</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="shell hero-grid">
+        <p class="eyebrow hero-kicker">Computer Science undergraduate ·&nbsp;City&nbsp;St&nbsp;George’s, University&nbsp;of&nbsp;London</p>
+
+        <img class="hero-motif" src="assets/hero-motif.svg" alt="" width="232" height="232">
+
+        <h1 class="hero-title" id="hero-title">Yaseen Barlas<span class="title-stop" aria-hidden="true">.</span></h1>
+
+        <p class="hero-lede">I build software for the web, the command line, and the occasional home server.</p>
+
+        <div class="hero-actions">
+          <a class="button" href="#work">See the work <span class="arrow arrow--down" aria-hidden="true">↓</span></a>
+          <a class="quiet-link" href="https://github.com/yb278" target="_blank" rel="noopener noreferrer">
+            <span class="u-draw">GitHub</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+            <span class="sr-only"> (opens in a new tab)</span>
+          </a>
+        </div>
+
+        <nav class="contents" aria-label="Project contents">
+          <p class="eyebrow contents-label">Contents</p>
+          <ol class="contents-list">
+            <li>
+              <a class="contents-link" href="#work-strategy">
+                <span class="contents-num">01</span>
+                <span class="contents-title"><span class="u-draw">Strategy dashboard</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="contents-link" href="#work-ytdlp">
+                <span class="contents-num">02</span>
+                <span class="contents-title"><span class="u-draw">ytdlp front end</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="contents-link" href="#work-fractal">
+                <span class="contents-num">03</span>
+                <span class="contents-title"><span class="u-draw">Fractal plotting</span></span>
+              </a>
+            </li>
+            <li>
+              <a class="contents-link" href="#work-myapi">
+                <span class="contents-num">04</span>
+                <span class="contents-title"><span class="u-draw">myApi</span></span>
+              </a>
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </section>
+
+    <section class="work" id="work" aria-labelledby="work-title">
+      <div class="shell work-inner">
+        <div class="work-header reveal">
+          <div class="work-heading">
+            <p class="eyebrow work-eyebrow">Index 01—04</p>
+            <h2 class="display" id="work-title">Selected work</h2>
+            <p class="work-support">A live web app, a self-hosted download queue, a Mandelbrot renderer and a small REST API.</p>
+          </div>
+        </div>
+
+        <ol class="work-list">
+          <li class="project reveal" id="work-strategy">
+            <span class="project-num">01</span>
+
+            <div class="project-main">
+              <h3 class="project-title">
+                <a href="https://github.com/yb278/mosque-manager" target="_blank" rel="noopener noreferrer">Strategy dashboard<span class="sr-only"> (opens in a new tab)</span></a>
+              </h3>
+              <p class="project-tags">
+                <span class="tag">TypeScript<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">Next.js<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">Prisma<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">SQLite</span>
+              </p>
+            </div>
+
+            <p class="project-desc">A strategy tracker for a mosque, built around focus areas, outcomes and milestones. Editors update progress, viewers follow the dashboard, and admins manage accounts and CSV imports.</p>
+
+            <ul class="project-links">
+              <li>
+                <a class="meta-link" href="https://mosque-manager-five.vercel.app" target="_blank" rel="noopener noreferrer">
+                  Live app <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> for Strategy dashboard (opens in a new tab)</span>
+                </a>
+              </li>
+              <li>
+                <a class="meta-link" href="https://github.com/yb278/mosque-manager" target="_blank" rel="noopener noreferrer">
+                  GitHub <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> for Strategy dashboard (opens in a new tab)</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="project reveal" id="work-ytdlp">
+            <span class="project-num">02</span>
+
+            <div class="project-main">
+              <h3 class="project-title">
+                <a href="https://github.com/yb278/ytdlp-front-end" target="_blank" rel="noopener noreferrer">ytdlp front end<span class="sr-only"> (opens in a new tab)</span></a>
+              </h3>
+              <p class="project-tags">
+                <span class="tag">Python<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">FastAPI<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">SQLite<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">Docker</span>
+              </p>
+            </div>
+
+            <p class="project-desc">A low-footprint, self-hosted yt-dlp front end built to run on one ARM64 box. Jobs survive restarts, progress streams over SSE, and old files clean themselves up.</p>
+
+            <ul class="project-links">
+              <li>
+                <a class="meta-link" href="https://github.com/yb278/ytdlp-front-end" target="_blank" rel="noopener noreferrer">
+                  GitHub <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> for ytdlp front end (opens in a new tab)</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="project reveal" id="work-fractal">
+            <span class="project-num">03</span>
+
+            <div class="project-main">
+              <h3 class="project-title">
+                <a href="https://github.com/yb278/FractalPlotting" target="_blank" rel="noopener noreferrer">Fractal plotting<span class="sr-only"> (opens in a new tab)</span></a>
+              </h3>
+              <p class="project-tags">
+                <span class="tag">Java<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">Swing<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">multithreading</span>
+              </p>
+            </div>
+
+            <p class="project-desc">A Java Mandelbrot explorer with click-to-zoom, drag-to-pan and progressive rendering. Each frame is split across a thread pool for faster draws.</p>
+
+            <ul class="project-links">
+              <li>
+                <a class="meta-link" href="https://github.com/yb278/FractalPlotting" target="_blank" rel="noopener noreferrer">
+                  GitHub <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> for Fractal plotting (opens in a new tab)</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+
+          <li class="project reveal" id="work-myapi">
+            <span class="project-num">04</span>
+
+            <div class="project-main">
+              <h3 class="project-title">
+                <a href="https://github.com/yb278/myApi" target="_blank" rel="noopener noreferrer">myApi<span class="sr-only"> (opens in a new tab)</span></a>
+              </h3>
+              <p class="project-tags">
+                <span class="tag">Node.js<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">Express<span class="tag-sep" aria-hidden="true">&nbsp;/</span></span>
+                <span class="tag">Joi</span>
+              </p>
+            </div>
+
+            <p class="project-desc">A small Express REST API for merchant records, with Joi-validated CRUD endpoints and an Excel spreadsheet as its datastore.</p>
+
+            <ul class="project-links">
+              <li>
+                <a class="meta-link" href="https://my-api-beta-six.vercel.app" target="_blank" rel="noopener noreferrer">
+                  Live demo <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> for myApi (opens in a new tab)</span>
+                </a>
+              </li>
+              <li>
+                <a class="meta-link" href="https://github.com/yb278/myApi" target="_blank" rel="noopener noreferrer">
+                  GitHub <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> for myApi (opens in a new tab)</span>
+                </a>
+              </li>
+            </ul>
+          </li>
+        </ol>
+
+        <p class="work-more reveal">
+          <a class="quiet-link" href="https://github.com/yb278" target="_blank" rel="noopener noreferrer">
+            <span class="u-draw">More on GitHub</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+            <span class="sr-only"> (opens in a new tab)</span>
+          </a>
+        </p>
+      </div>
+    </section>
+
+    <section class="about" id="about" aria-labelledby="about-title">
+      <div class="shell about-grid">
+        <div class="about-intro reveal">
+          <p class="eyebrow">About</p>
+          <h2 class="display about-title" id="about-title">Useful first. Quiet second.</h2>
+        </div>
+
+        <div class="about-copy reveal">
+          <p class="about-lead">I’m Yaseen, a computer science undergraduate at City St George’s, University of London. I like understanding systems end to end — the request, the queue, the protocol and the cleanup afterwards.</p>
+          <p class="about-body">That curiosity shows up in my work: a strategy tracker, a self-hosted download queue, a Mandelbrot renderer and a small REST API. I care about software that does its job, then gets out of the way.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="shell contact-grid">
+        <div class="contact-main reveal">
+          <p class="eyebrow">Contact</p>
+          <h2 class="display" id="contact-title">Say hello.</h2>
+          <p class="contact-lede">For collaborations, or a question about how something works, email is the best way to reach me.</p>
+          <a class="button contact-button" href="mailto:yaseenbarlas@gmail.com">
+            Email me <span class="arrow arrow--ne" aria-hidden="true">↗</span>
+          </a>
+        </div>
+
+        <ul class="contact-list reveal">
+          <li class="contact-item">
+            <p class="eyebrow contact-label">Email</p>
+            <a class="contact-link" href="mailto:yaseenbarlas@gmail.com">yaseenbarlas@gmail.com</a>
+          </li>
+          <li class="contact-item">
+            <p class="eyebrow contact-label">GitHub</p>
+            <a class="contact-link" href="https://github.com/yb278" target="_blank" rel="noopener noreferrer">
+              github.com/yb278 <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          </li>
+          <li class="contact-item">
+            <p class="eyebrow contact-label">LinkedIn</p>
+            <a class="contact-link" href="https://www.linkedin.com/in/yaseen-b-419942246" target="_blank" rel="noopener noreferrer">
+              linkedin.com/in/yaseen-b-419942246 <span class="arrow" aria-hidden="true">↗</span><span class="sr-only"> (opens in a new tab)</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="shell footer-inner">
+      <div class="footer-top">
+        <p class="brand brand--footer">Yaseen Barlas<span class="brand-mark" aria-hidden="true"></span></p>
+
+        <nav class="footer-nav" aria-label="Footer">
+          <a class="footer-link" href="https://github.com/yb278" target="_blank" rel="noopener noreferrer">
+            <span class="u-draw">GitHub</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+            <span class="sr-only"> (opens in a new tab)</span>
+          </a>
+          <a class="footer-link" href="mailto:yaseenbarlas@gmail.com">
+            <span class="u-draw">Email</span>
+            <span class="arrow" aria-hidden="true">↗</span>
+          </a>
+          <a class="footer-link" href="#top">
+            <span class="u-draw">Back to top</span>
+            <span class="arrow arrow--up" aria-hidden="true">↑</span>
+          </a>
+        </nav>
+      </div>
+
+      <div class="footer-meta">
+        <p class="copyright">© <span data-year>2026</span> Yaseen Barlas.</p>
+        <p class="colophon">Set in Fraunces, Instrument Sans &amp; IBM Plex Mono. Built&nbsp;by&nbsp;hand — no trackers, no build step.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js" defer onerror="document.documentElement.classList.replace('js', 'no-js')"></script>
+</body>
+</html>
