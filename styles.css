@@ -722,10 +722,11 @@ a:focus-visible .u-draw::after {
   grid-template-areas:
     "num  main"
     ".    desc"
+    ".    media"
     ".    links";
   align-items: start;
   column-gap: 16px;
-  row-gap: 12px;
+  row-gap: 16px;
   padding-block: 24px;
   border-bottom: 1px solid var(--rule);
 }
@@ -788,6 +789,22 @@ a:focus-visible .u-draw::after {
   line-height: 1.55;
 }
 
+.project-media {
+  grid-area: media;
+  width: min(100%, 360px);
+  margin: 0;
+}
+
+.project-media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--paper-tint);
+  border: 1px solid var(--ink);
+}
+
 .project-links {
   display: flex;
   flex-wrap: wrap;
@@ -815,12 +832,13 @@ a:focus-visible .u-draw::after {
 
 @media (min-width: 640px) {
   .project {
-    grid-template-columns: 48px minmax(0, 1fr) 168px;
+    grid-template-columns: 48px minmax(0, 1fr) clamp(200px, 28vw, 220px);
     grid-template-areas:
-      "num  main  links"
+      "num  main  media"
+      ".    desc  media"
       ".    desc  links";
     column-gap: var(--grid-gap);
-    row-gap: 8px;
+    row-gap: 12px;
   }
 
   .project-num {
@@ -830,27 +848,35 @@ a:focus-visible .u-draw::after {
   .project-desc {
     margin-top: 4px;
   }
-
-  .project-links {
-    flex-direction: column;
-    align-items: flex-end;
-    justify-self: end;
-    gap: 0;
-    text-align: right;
-  }
 }
 
 @media (min-width: 1024px) {
   .project {
-    grid-template-columns: 56px minmax(0, 1.5fr) minmax(0, 1.05fr) 168px;
-    grid-template-areas: "num main desc links";
+    grid-template-columns: 56px minmax(0, 1.3fr) minmax(0, 1fr) clamp(225px, 22vw, 280px);
+    grid-template-areas:
+      "num main desc media"
+      "num main desc links";
     column-gap: var(--grid-gap);
+    row-gap: 12px;
     padding-block: 32px;
   }
 
   .project-desc {
     margin-top: 0;
     padding-top: 6px;
+  }
+
+  .project-media {
+    width: 100%;
+    align-self: start;
+  }
+
+  .project-links {
+    flex-direction: row;
+    align-items: center;
+    justify-self: stretch;
+    gap: 0 16px;
+    text-align: left;
   }
 }
 

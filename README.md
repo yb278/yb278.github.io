@@ -14,7 +14,7 @@ The personal portfolio of Yaseen Barlas, built as a small technical journal: war
 | `styles.css` | Every style, including the self-hosted `@font-face` rules and motion rules. |
 | `script.js` | Current year and one IntersectionObserver scroll-reveal pass. |
 | `404.html` | Matching not-found shell. Uses root-absolute asset links so it works at any missing URL. |
-| `assets/` | `hero-motif.svg`, `favicon.svg`, `og-image.png` (1200×630) and `fonts/`. |
+| `assets/` | `hero-motif.svg`, `favicon.svg`, `og-image.png` (1200×630), `fonts/` and `projects/` (four project previews). |
 | `Yaseen_Barlas_CV.pdf` | Downloadable CV, linked from the header and footer. |
 | `robots.txt` | Allows all crawlers and points at the sitemap. |
 | `sitemap.xml` | Lists the root URL only. |
@@ -53,11 +53,22 @@ The contact list is a `<ul class="contact-list">` in `index.html`: one `<li>` pe
 The four projects live in the `<ol class="work-list">` in `index.html`. Each row is an `<li class="project">` with:
 
 - an `id` used by the hero contents link (`work-strategy`, `work-ytdlp`, `work-fractal`, `work-myapi`);
-- a number (`01`–`04`), an `<h3>` title linking to the repository, a tag line, a description, and a list of live/GitHub links.
+- a number (`01`–`04`), an `<h3>` title linking to the repository, a tag line, a description, a 4:3 preview image, and a list of live/GitHub links.
 
 If you change a project title, change the matching entry in the hero `<nav class="contents">` list too. To keep anchors working, update the matching `id` on the row and the `href="#…"` on the contents link together. If you add or remove rows, update the contents list, the numbering and the meta description so they still agree.
 
 Project links open in a new tab via `target="_blank" rel="noopener noreferrer"`; keep the hidden new-tab announcement on each one.
+
+### Project images
+
+Each project row includes a 4:3 preview image in `assets/projects/`, stored at 720×540 with `width`/`height` attributes and descriptive alt text. They are lazy-loaded.
+
+- `strategy-dashboard.webp` — captured from a local demo run of `mosque-manager` with synthetic data.
+- `ytdlp-front-end.webp` — captured from a local run of `ytdlp-front-end` with a sample download (the screenshot shows the public Big Buck Bunny short film).
+- `fractal-plotting.webp` — cropped from `Images/Screenshot 2024-11-28 214146.png` in the `FractalPlotting` repository.
+- `myapi.webp` — captured from the `myApi` status page running locally.
+
+To swap a preview, replace the file with another 720×540 (4:3) image and update the matching `alt` text in `index.html`. Keep the filename, or update the image `src` too.
 
 ### CV
 
@@ -121,6 +132,7 @@ If the site moves to a custom domain:
 
 - [ ] `assets/og-image.png` is present at 1200×630 and the four `https://yb278.github.io/…` URLs in the head match the intended domain.
 - [ ] `Yaseen_Barlas_CV.pdf` is the latest export and the header/footer CV links resolve.
+- [ ] The four `assets/projects/` preview images are current and their alt text still describes them.
 - [ ] All four project repositories and the two live demos load.
 - [ ] `yaseenbarlas@gmail.com` and the LinkedIn URL are current.
 - [ ] Tab through the page, then test at 320, 375, 768, 1024 and 1440px, at 200% zoom, with JS disabled and with reduced motion enabled.
