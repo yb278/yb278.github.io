@@ -1,4 +1,4 @@
-/* Yaseen Barlas — portfolio
+/* Yaseen Barlas portfolio
    Progressive enhancement only: current year and one scroll-reveal pass.
    Every section is visible without JavaScript. No dependencies, no trackers. */
 

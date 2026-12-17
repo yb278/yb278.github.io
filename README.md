@@ -1,4 +1,4 @@
-# Yaseen Barlas — portfolio
+# Yaseen Barlas portfolio
 
 The personal portfolio of Yaseen Barlas, built as a small technical journal: warm paper, ink type, one vermilion accent, no cards, no build step.
 
@@ -63,10 +63,10 @@ Project links open in a new tab via `target="_blank" rel="noopener noreferrer"`;
 
 Each project row includes a 4:3 preview image in `assets/projects/`, stored at 720×540 with `width`/`height` attributes and descriptive alt text. They are lazy-loaded.
 
-- `strategy-dashboard.webp` — captured from a local demo run of `mosque-manager` with synthetic data.
-- `ytdlp-front-end.webp` — captured from a local run of `ytdlp-front-end` with a sample download (the screenshot shows the public Big Buck Bunny short film).
-- `fractal-plotting.webp` — cropped from `Images/Screenshot 2024-11-28 214146.png` in the `FractalPlotting` repository.
-- `myapi.webp` — captured from the `myApi` status page running locally.
+- `strategy-dashboard.webp`: captured from a local demo run of `mosque-manager` with synthetic data.
+- `ytdlp-front-end.webp`: captured from a local run of `ytdlp-front-end` with a sample download (the screenshot shows the public Big Buck Bunny short film).
+- `fractal-plotting.webp`: cropped from `Images/Screenshot 2024-11-28 214146.png` in the `FractalPlotting` repository.
+- `myapi.webp`: captured from the `myApi` status page running locally.
 
 To swap a preview, replace the file with another 720×540 (4:3) image and update the matching `alt` text in `index.html`. Keep the filename, or update the image `src` too.
 

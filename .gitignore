@@ -1,4 +1,4 @@
-# Local research, QA tooling and workspace helpers — never part of the site.
+# Local research, QA tooling and workspace helpers: never part of the site.
 research/
 .qa/
 .tools/
