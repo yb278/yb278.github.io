@@ -15,6 +15,7 @@ The personal portfolio of Yaseen Barlas, built as a small technical journal: war
 | `script.js` | Current year and one IntersectionObserver scroll-reveal pass. |
 | `404.html` | Matching not-found shell. Uses root-absolute asset links so it works at any missing URL. |
 | `assets/` | `hero-motif.svg`, `favicon.svg`, `og-image.png` (1200×630) and `fonts/`. |
+| `Yaseen_Barlas_CV.pdf` | Downloadable CV, linked from the header and footer. |
 | `robots.txt` | Allows all crawlers and points at the sitemap. |
 | `sitemap.xml` | Lists the root URL only. |
 | `.nojekyll` | Tells GitHub Pages to serve the files as-is. |
@@ -57,6 +58,12 @@ The four projects live in the `<ol class="work-list">` in `index.html`. Each row
 If you change a project title, change the matching entry in the hero `<nav class="contents">` list too. To keep anchors working, update the matching `id` on the row and the `href="#…"` on the contents link together. If you add or remove rows, update the contents list, the numbering and the meta description so they still agree.
 
 Project links open in a new tab via `target="_blank" rel="noopener noreferrer"`; keep the hidden new-tab announcement on each one.
+
+### CV
+
+The header and footer **CV** links open `Yaseen_Barlas_CV.pdf` in a new tab. The current PDF is an export of the supplied `Yaseen Barlas_CV_master.docx`; the source `.docx` is not committed.
+
+To update it, export the latest CV as a PDF, replace `Yaseen_Barlas_CV.pdf` at the repository root, and keep the filename. If you rename it, update the CV links in `index.html` and `404.html` (the links use a relative path on the home page and root-absolute paths on `404.html`).
 
 ### Colours, type and motion
 
@@ -113,6 +120,7 @@ If the site moves to a custom domain:
 ### Before the first publish
 
 - [ ] `assets/og-image.png` is present at 1200×630 and the four `https://yb278.github.io/…` URLs in the head match the intended domain.
+- [ ] `Yaseen_Barlas_CV.pdf` is the latest export and the header/footer CV links resolve.
 - [ ] All four project repositories and the two live demos load.
 - [ ] `yaseenbarlas@gmail.com` and the LinkedIn URL are current.
 - [ ] Tab through the page, then test at 320, 375, 768, 1024 and 1440px, at 200% zoom, with JS disabled and with reduced motion enabled.

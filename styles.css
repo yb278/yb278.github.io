@@ -416,6 +416,7 @@ a:focus-visible .u-draw::after {
 .primary-list a {
   display: inline-flex;
   align-items: center;
+  gap: 4px;
   min-height: 44px;
   min-width: 44px;
   color: var(--ink);
