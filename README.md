@@ -52,7 +52,7 @@ The contact list is a `<ul class="contact-list">` in `index.html`: one `<li>` pe
 
 The four projects live in the `<ol class="work-list">` in `index.html`. Each row is an `<li class="project">` with:
 
-- an `id` used by the hero contents link (`work-strategy`, `work-ytdlp`, `work-fractal`, `work-myapi`);
+- an `id` used by the hero contents link (`work-strategy`, `work-ytdlp`, `work-fractal`, `work-ipos`);
 - a number (`01`–`04`), an `<h3>` title linking to the repository, a tag line, a description, a 4:3 preview image, and a list of live/GitHub links.
 
 If you change a project title, change the matching entry in the hero `<nav class="contents">` list too. To keep anchors working, update the matching `id` on the row and the `href="#…"` on the contents link together. If you add or remove rows, update the contents list, the numbering and the meta description so they still agree.
@@ -66,7 +66,7 @@ Each project row includes a 4:3 preview image in `assets/projects/`, stored at 7
 - `strategy-dashboard.webp`: captured from a local demo run of `mosque-manager` with synthetic data.
 - `ytdlp-front-end.webp`: captured from a local run of `ytdlp-front-end` with a sample download (the screenshot shows the public Big Buck Bunny short film).
 - `fractal-plotting.webp`: cropped from `Images/Screenshot 2024-11-28 214146.png` in the `FractalPlotting` repository.
-- `myapi.webp`: captured from the `myApi` status page running locally.
+- `ipos-ca.webp`: captured from the IPOS-CA Point of Sale tab running locally with sample stock data.
 
 To swap a preview, replace the file with another 720×540 (4:3) image and update the matching `alt` text in `index.html`. Keep the filename, or update the image `src` too.
 
@@ -133,7 +133,7 @@ If the site moves to a custom domain:
 - [ ] `assets/og-image.png` is present at 1200×630 and the four `https://yb278.github.io/…` URLs in the head match the intended domain.
 - [ ] `Yaseen_Barlas_CV.pdf` is the latest export and the header/footer CV links resolve.
 - [ ] The four `assets/projects/` preview images are current and their alt text still describes them.
-- [ ] All four project repositories and the two live demos load.
+- [ ] All four project links and the live demo load.
 - [ ] `yaseenbarlas@gmail.com` and the LinkedIn URL are current.
 - [ ] Tab through the page, then test at 320, 375, 768, 1024 and 1440px, at 200% zoom, with JS disabled and with reduced motion enabled.
 - [ ] Validate `index.html`, `404.html` and the XML files; confirm no horizontal scrolling and that the h1 never collides with the seal.
